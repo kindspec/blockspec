@@ -446,6 +446,11 @@ left as they were and so do not list them as controls. The cases:
 `refusal/raw-html/accepts-a-vertical-tab-before-an-open-tag-s-bracket`,
 `refusal/raw-html/refuses-a-tab-before-a-single-quoted-attribute-value`.
 
+0004 left no rule in §11 that compares a similarity with 1, so §11.3's
+thresholds table lost its row "similarity below 1". The eight `WHY.md`
+files that quoted the table now quote it without that row. None of them
+used the row for its outcome, and no case, outcome or name changed.
+
 ## Shape
 
 The tree follows kindkit's case-tree convention (kindspec/kindkit
